@@ -1,0 +1,283 @@
+:root {
+  --bold-text: bold;
+  --main-color: white;
+  --text-align: center;                                                                                                                                                             
+}
+
+body {
+  background-color: black; 
+  margin: 4px;
+  margin-bottom: 100px; 
+  padding: 0;
+  font-family: 'Source Sans Pro', sans-serif;
+  margin-top: 5px;
+  scroll-behavior: smooth; 
+}
+
+nav {
+  height: 44px;
+  position: relative;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(2px) saturate(180%); 
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  border-radius: 2rem;
+  box-shadow: 0 8px 32px rgba(31, 38, 135, 0.2),  
+          inset 0 4px 20px rgba(255, 255, 255, 0.3);
+}
+
+nav:after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 2rem;
+  backdrop-filter: blur(1px);
+  box-shadow: inset -10px -8px 0px -11px rgba(255, 255, 255, 1),
+          inset 0px -9px 0px -8px rgba(255, 255, 255, 1);
+  opacity: 0.6;
+  z-index: -1;
+  filter: blur(1px) drop-shadow(10px 4px 6px black) brightness(115%);
+}
+
+.menu {
+  position: fixed;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 1000px;
+  overflow: hidden;
+}
+
+.menu ul {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  height: 44px;
+}
+
+.menu ul li {
+  list-style: none;
+}
+
+.menu ul li a {
+  color: var(--main-color);
+  text-decoration: none;
+  line-height: 44px;
+  display: block;
+  transition: 0.5s;
+}
+
+.build-for-apple-intelligence {
+  margin-top: -150px;
+}
+
+.iphone-16-pro {
+  margin-left: auto;
+  margin-right: auto;
+  display: block;
+  text-align: var(--text-align);
+  margin-top: 40px;
+}
+
+.header-iphone-16-pro {
+  color: var(--main-color);
+  font-weight: var(--bold-text);
+  font-size: 15px;
+}
+
+.product-iphone-16-pro {
+  margin-top: -100px;
+}
+
+.buy-btn {
+  margin-top: -100px;
+}
+
+.buy-btn-iphone-16-pro {
+  color: var(--main-color);
+  background-color: rgb(0, 122, 255);
+  border: none;
+  border-radius: 30px;
+  padding: 12px 15px;
+  font-size: 17px;
+  text-decoration: none;
+  cursor: pointer;
+  transition: opacity 0.15s box-shadow 0.15s;
+}
+
+.buy-btn-iphone-16-pro:hover {
+  opacity: 0.8;
+  box-shadow: 10px 10px 15px rgba(255, 255, 255, 0.2);
+}
+
+.price-iphone-16-pro {
+  font-family: 'Source Sans Pro', sans-serif; 
+  color: var(--main-color);
+  font-size: 18px; 
+  margin-top: 30px;
+  margin-bottom: 300px;
+  font-weight: var(--bold-text); 
+}
+
+.preview-iphone-16-pro { 
+  color: var(--main-color); 
+  margin-left: auto;
+  margin-right: auto;
+  display: block;
+  font-weight: var(--bold-text);
+}
+
+.header-preview-iphone-16-pro {
+  margin-top: -80px;
+  margin-left: -1200px;
+  font-size: 50px;
+}
+
+.preview-img-iphone-16-pro {
+  margin-top: 50px;
+}
+
+.iphone-16-pro-showcase {
+  margin-left: auto;
+  margin-right: auto;
+  text-align: var(--text-align);
+  justify-content: center;
+}
+
+.iphone-16-pro-showcase-text-img {
+  margin-left: auto;
+  margin-right: auto;
+  display: block;
+  width: max-content; 
+  height: 350px;
+  text-align: var(--text-align);
+}
+
+.iphone-16-pro-showcase-img {
+  margin-top: 50px;
+  text-align: var(--text-align);
+}
+
+.iphone-16-pro-showcase-details {
+  text-align: var(--text-align);
+  color: grey;
+  font-weight: var(--bold-text);
+  font-size: 21px;
+  line-height: 30px;
+}
+
+.iphone-16-pro-showcase-details-color {
+  color: var(--main-color);
+}
+
+.header-explore-more-iphone {
+  color: var(--main-color); 
+  font-weight: var(--bold-text);
+  font-size: 50px;
+  margin-top: 150px;
+}
+
+.explore-more-iphone {
+  color: var(--main-color);
+  text-align: var(--text-align);
+  justify-content: center;
+  display: flex;
+  margin-top: 120px;
+}
+
+.explore-more-iphone-img-1-header {
+  padding-right: 100px;
+  font-weight: var(--bold-text);
+  font-size: 30px;
+  margin-left: 100px;
+  margin-top: 50px;
+  margin-bottom: 5px;
+}
+
+.explore-more-iphone-img-2-header { 
+  padding-left: 100px;
+  font-weight: var(--bold-text);
+  font-size: 30px;
+  margin-left: -100px;
+  margin-top: 50px;
+  margin-bottom: 5px; 
+}
+
+.explore-more-iphone-iphone-16-pro-price {
+  font-weight: var(--bold-text);
+}
+
+.explore-more-iphone-iphone-16-price {
+  font-weight: var(--bold-text); 
+}
+
+.explore-more-iphone-iphone-16-pro-current-viewing {
+  margin-top: 20px;
+}
+
+.explore-more-iphone-iphone-16-learn-more {
+  margin-top: 100px;
+  text-decoration: none;
+  color: var(--main-color);
+  background-color: rgb(0, 122, 255); 
+  border: none; 
+  border-radius: 30px;
+  padding: 15px 20px;
+  font-size: 15px; 
+}
+
+.explore-more-iphone-iphone-16-pro-buy {
+  color: rgb(0, 122, 255);
+  text-decoration: none;
+}
+
+.explore-more-iphone-iphone-16-buy {
+  color: rgb(0, 122, 255);
+  text-decoration: none;
+}
+
+.three-images {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 100px;
+}
+
+.three-images-text-1 { 
+  text-align: var(--text-align);
+  margin-top: 40px;
+  margin-left: -1100px;
+  color:#86868b;
+  font-weight: var(--bold-text);
+  font-size: 17px;
+}
+
+.three-imges-text-change-color-white-1 {
+  color: var(--main-color);
+}
+
+.three-images-text-2 {
+  color: #86868b;
+  font-weight: var(--bold-text); 
+  margin-top: -100px; 
+}
+
+.three-images-text-change-color-white-2 {
+  color: var(--main-color);
+}
+
+.three-images-text-3 {
+  color: #86868b;
+  font-weight: var(--bold-text);
+  margin-right: -1100px;
+  margin-top: -70px;  
+}
+
+.three-images-text-change-color-white-3 {
+  color: var(--main-color); 
+} 

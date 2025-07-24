@@ -1,0 +1,202 @@
+:root { /* I try using the root */
+    --color: white; /* I try using the root */
+    --bold-text: bold; 
+    --text-align: center;
+    --decoration-1: none;
+    --decoration-2: underline;
+  }
+
+  body {
+    background-color: black;
+    margin: 4;
+    padding: 0;
+    font-family: 'Source Sans Pro', sans-serif; 
+    margin-top: 5px; 
+    margin-bottom: 300px;                    
+  }
+
+  nav {
+    height: 44px;
+    position: relative;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(2px) saturate(180%);
+    border: 1px solid rgba(255, 255, 255, 0.8);
+    border-radius: 2rem;
+    box-shadow: 0 8px 32px rgba(31, 38, 135, 0.2),
+      inset 0 4px 20px rgba(255, 255, 255, 0.3);
+  }
+
+  nav:after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 2rem;
+    backdrop-filter: blue(1px);
+    box-shadow: inset -10px -8px 0px -11px rgba(255, 255, 255, 1),
+      inset 0px -9px 0px -8px rgba(255, 255, 255, 1);
+    opacity: 0.6;
+    z-index: -1;
+    filter: blur(1px) drop-shadow(10px 4px 6px black) brightness(155%);
+  }
+
+  .menu {
+    position: fixed;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 1000px;
+    overflow: hidden;
+  }
+
+  .menu ul {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    height: 44px
+  }
+
+  .menu ul li {
+    list-style: none;
+  }
+
+  .menu ul li a {
+    color: var(--color);
+    text-decoration: none;
+    line-height: 44px;
+    display: block;
+    transition: 0.5s;
+  }
+
+  .top-page {
+    text-align: left; 
+    display: flex;
+    margin-top: 100px;
+  }
+
+  .top-page-header {
+    color: #6e6e73;
+    font-weight: 600;
+    font-size: 40px;
+    width: 550px;
+    margin-left: 100px;
+  }
+
+  .top-page-header-adjust-color {
+    color: white;
+    font-size: 40px;
+  }
+
+  .product {
+    margin-top: 150px;
+    display: inline-block;
+  }
+
+  .product-img-1 {
+    margin-left: 100px;
+  }
+
+  .product-img-2 {
+    margin-left: 100px;
+  }
+
+  .product-img-3 {
+    margin-left: 100px;
+  }
+
+  .product-img-4 {
+    margin-left: 100px;
+  }
+
+  .product-img-5 {
+    margin-left: 100px;
+  }
+
+  .product-img-6 {
+    margin-left: 100px;
+  }
+
+  .product-img-7 {
+    margin-left: 100px;
+  } 
+
+  .product-name {
+    display: inline-block;
+    margin-top: 30px;
+    font-size: 18px;
+  }
+
+  .product-name-mac {
+    color: var(--color);
+    margin-left: 170px;
+    text-decoration: var(--decoration);
+  }
+
+  .product-name-mac:hover {
+    text-decoration: var(--decoration-2);
+  }
+
+  .product-name-iphone {
+    color: var(--color);
+    margin-left: 190px;
+    text-decoration: var(--decoration);
+  }
+
+  .product-name-iphone:hover {
+    text-decoration: var(--decoration-2);
+  }
+
+  .product-name-ipad {
+    color: var(--color);
+    margin-left: 205px;
+    text-decoration: var(--decoration);
+  }
+
+  .product-name-ipad:hover {
+    text-decoration: var(--decoration-2);
+  }
+
+  .product-name-apple-watch {
+    color: var(--color);
+    margin-left: 180px;
+    text-decoration: var(--decoration);
+  }
+
+  .product-name-apple-watch:hover {
+    text-decoration: var(--decoration-2);
+  }
+
+  .product-name-apple-vision-pro {
+    color: var(--color);
+    margin-left: 140px;
+    text-decoration: var(--decoration);
+  }
+
+  .product-name-apple-vision-pro:hover {
+    text-decoration: var(--decoration-2);
+  }
+
+  .product-name-home-pod {
+    color: var(--color);
+    margin-left: 140px;
+    text-decoration: var(--decoration);
+  } 
+
+  .product-name-home-pod:hover {
+    text-decoration: var(--decoration-2);
+  }
+
+  .product-name-accessories {
+    color: var(--color);
+    margin-left: 150px;
+    text-decoration: var(--decoration);
+  }
+
+  .product-name-accessories:hover {
+    text-decoration: var(--decoration-2);
+  } 

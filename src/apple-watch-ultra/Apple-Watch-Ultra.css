@@ -1,0 +1,309 @@
+:root {
+  --font-weight: 600;
+  --font-size: 21px;
+  --text-align: center;
+  --color: white;
+}
+body {
+  background-color: black;
+  margin: 4px;
+  padding: 0;
+  font-family: 'Source Sans Pro', sans-serif; 
+  margin-top: 5px;
+  scroll-behavior: smooth; 
+}
+nav {
+  height: 44px;
+  position: relative;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(2px) saturate(180%);
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  border-radius: 2rem;
+  box-shadow: 0 8px 32px rgba(31, 38, 135, 0.2),
+          inset 0 4px 20px rgba(255, 255, 255, 0.3);
+}
+nav:after {
+  content: '';
+  position: absolute; 
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 2rem;
+  backdrop-filter: blur(1px);
+  box-shadow: inset -10px -8px 0px -11px rgba(255, 255, 255, 1),
+          inset 0px -9px 0px -8px rgba(255, 255, 255, 1);
+  opacity: 0.6;
+  z-index: -1;
+  filter: blur(1px) drop-shadow(10px 4px 6px black) brightness(115%);
+}
+.menu {
+  position: fixed;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 1000px;
+  overflow: hidden;
+}
+.menu ul {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: space-evenly; 
+  align-items: center;
+  height: 44px;
+}
+.menu ul li {
+  list-style: none;
+}
+.menu ul li a {
+  color: var(--color);
+  text-decoration: none;
+  line-height: 44px;
+  display: block;
+  transition: 0.5s;
+}  
+.apple-watch-ultra {
+  margin-left: auto;
+  margin-right: auto;
+  display: block;
+  text-align: var(--text-align);
+}
+.text-apple-watch-ultra {
+  margin-top: 150px;
+}
+.product-apple-watch-ultra {
+  margin-top: 50px;
+  text-align: var(--text-align);
+} 
+.details-apple-watch-ultra {
+  font-family: SF Pro Display, SF Pro Icons, Helvetica Neue, Helvetica, Arial, sans-serif;
+  color: var(--color);
+  font-size: 40px;
+  text-align: var(--text-align);
+}
+.btn {
+  margin-left: auto;
+  margin-right: auto;
+  display: block;
+  text-align: var(--text-align);
+}
+.buy-button-apple-watch-ultra { 
+  color: var(--color);
+  background-color: rgb(0, 122, 255);
+  border: none;
+  border-radius: 35px;
+  font-size: 17px;
+  padding: 12px 15px; 
+  margin-top: 40px;
+  margin-bottom: 200px;
+  cursor: pointer;
+  display: inline-block;
+  text-decoration: none;
+  transition: opacity 0.15s, box-shadow 0.15s;
+}
+.buy-button-apple-watch-ultra:hover {
+  opacity: 0.8;
+  box-shadow: 10px 10px 15px rgba(255, 255, 255, 0.3);
+}
+.btn-text-apple-watch-ultra {
+  color: grey;
+  font-size: 20px;
+  margin-top: -235px;
+  margin-left: 390px;
+  font-weight: bold;
+  text-align: var(--text-align);
+  margin-bottom: 250px;
+}
+.paragraph-under-header {
+  text-align: var(--text-align);
+  margin-top: -10px;
+}
+.paragraph-under-header-style {
+  font-weight: bold;
+  font-weight: var(--font-weight); 
+  color: #86868b;
+  font-size: 24px;  
+}
+.link-flim {
+  text-align: var(--text-align);
+  margin-top: 40px;
+}
+.link-to-flim {
+  color: var(--color);
+  font-weight: bold;
+  font-size: 23px; 
+  text-decoration: none; 
+}
+.link-to-flim:hover {
+  text-decoration: underline;
+}
+.second-img {
+  text-align: var(--text-align);
+  font-weight: bold;
+  color: var(--color);
+  margin-top: -120px;
+  margin-bottom: 400px;
+}
+.second-img-header {
+  font-size: 25px;
+}
+.second-img-main-text {
+  font-size: 80px;
+  margin-top: -10px;
+}
+.second-img-img-1 {
+  margin-top: 50px;
+}
+.second-img-description {
+  margin-top: -200px;
+  margin-bottom: 300px;
+  font-family: SF Pro Display, SF Pro Icons, Helvetica Neue, Helvetica, Arial, sans-serif;
+}
+.second-img-descriptoin-main {
+  color: #86868b;
+  text-align: left; 
+  font-size: var(--font-size);
+  font-weight: var(--font-weight);
+  margin-left: 600px;
+  margin-top: -100px;
+  line-height: 30px;
+}
+.second-img-description-color-adjusting-1 {
+  color: var(--color);
+}
+.second-img-description-details-1 {
+  color: var(--color);
+  font-size: 48px;
+  text-align: right; 
+  margin-right: 500px;
+  margin-top: -200px;
+  font-weight: var(--font-weight);
+}
+.second-img-description-details-1-sub {
+  color: #86868b;
+  font-weight: var(--font-weight);
+  font-size: var(--font-size);
+  text-align: right;
+  margin-right: 385px;
+  margin-top: -20px;
+}
+.second-img-description-details-2 {
+  color: var(--color);
+  font-size: 48px;
+  font-weight: var(--font-weight);
+  text-align: right; 
+  margin-right: 545px;
+}
+.second-img-description-details-2-sub {
+  color: #86868b;
+  font-size: var(--font-size);
+  font-weight: var(--font-weight);
+  text-align: right; 
+  margin-right: 420px;
+  margin-top: -20px;
+}
+.second-img-description-details-3 {
+  color: var(--color);
+  font-size: 48px;
+  font-weight: var(--font-weight);
+  text-align: right;
+  margin-right: 600px;
+}
+.second-img-description-details-3-sub {
+  color: #86868b;
+  font-size: var(--font-size);
+  font-weight: var(--font-weight);
+  text-align: right;
+  margin-right: 545px;
+  margin-top: -20px;
+}
+.third-img {
+  text-align: left;
+  margin-top: -100px;
+  margin-left: 450px;
+}
+.third-img-description {
+  color: #86868b;
+  font-size: var(--font-size);
+  font-weight: var(--font-weight);
+  text-align: left; 
+  margin-top: -400px;
+  margin-left: 1100px;
+  line-height: 25px;
+  margin-bottom: 500px; 
+}
+.third-img-description-color-adjust {
+  color: var(--color);
+}
+.fouth-section {
+  color: #86868b;
+  margin-bottom: 500px;
+}
+.fouth-section-img {
+  margin-top: -100px;
+  margin-left: 550px;
+  margin-bottom: 500px; 
+}
+.fouth-section-text-description-text-1 {
+  color: #86868b;
+  font-size: var(--font-size);
+  font-weight: var(--font-weight);
+  margin-top: -470px;
+  margin-left: 550px;
+}
+.fouth-section-text-description-text-1-color-adjust {
+  color: var(--color);
+}
+.fouth-section-1 {
+  color: #86868b;
+  font-weight: var(--font-weight);
+  margin-top: 100px;
+  font-size: var(--font-size);
+}
+.fouth-section-1-1 {
+  margin-left: 545px;
+}
+.fouth-sectoin-1-2 {
+  margin-top: -45px;
+  margin-left: 790px;
+}
+.fouth-section-1-3 {
+  margin-top: -45px;
+  margin-left: 1050px;
+}
+.fouth-section-2 {
+  color: #f56900;
+  font-size: var(--font-size);
+  font-weight: var(--font-weight);
+}
+.fouth-section-2-1 {
+  margin-top: -10px;
+  margin-left: 540px;
+}
+.fouth-section-2-2 {
+  margin-top: -75px;
+  margin-left: 790px; 
+}
+.fouth-section-2-3 {
+  margin-top: -75px;
+  margin-left: 1040px;
+}
+.fouth-section-3 {
+  color: #86868b;
+  font-size: var(--font-size);
+  font-weight: var(--font-weight);
+}
+.fouth-section-3-1 { 
+  margin-top: -20px;
+  margin-left: 540px;
+}
+.fouth-section-3-2 {
+  margin-top: -45px;
+  margin-left: 790px;
+}
+.fouth-section-3-3 {
+  margin-top: -70px;
+  margin-left: 1040px;
+}
